@@ -99,6 +99,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [Galaxy Click](https://galaxy.click/) - Platform hosting hundreds of browser incrementals.
 - [CrazyGames (Incremental tag)](https://www.crazygames.com/t/incremental) - Filtered catalog.
 - [Awesome Games on GitHub](https://github.com/leereilly/games) - Open source games on GitHub (archived but extensive).
+- [GameHub](https://opencodepers.github.io/gamehub) - 3,737 free browser games taken from open source repos, each one credited to its own project, with real screenshots of the play field and 11 collections that fill themselves from the data. No account, no ads.
 - [Awesome PICO-8](https://github.com/pico-8/awesome-PICO-8) - Fantasy console games (many playable in browser).
 
 ## Contributing
